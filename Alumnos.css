@@ -1,0 +1,55 @@
+body{
+    display: flex;
+    justify-content: center;
+    min-height: fit-content;
+    margin: 0;
+    background-color: rgb(214, 243, 243);
+    font-family: Arial;
+    padding: 20px;
+}
+
+.Contenedor{
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+table{
+    background-color: white;
+    border-collapse: collapse;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.Titulo{
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+th, td {
+    text-align: center;
+    font-family: Arial;
+    border:1px solid #333;
+    border-color: black;
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+
+thead{
+    background-color:  #1a73e8;
+    font-family: Arial;
+    color: white;
+}
+
+.contenedorboton{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    margin-top: 10px;
+}
